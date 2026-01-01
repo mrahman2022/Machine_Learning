@@ -1,0 +1,28 @@
+# Titanic Machine Learning Analysis
+
+This project explores the **Titanic dataset** to understand passenger survival patterns using Python. The analysis focuses on features like **sex, age, and passenger class**.
+
+---
+
+## Project Highlights
+
+- **Survival Count:** Total survivors vs non-survivors.
+- **Gender Survival:** Women had higher survival rates than men.
+- **Class Impact:** Higher-class passengers survived more often.
+- **Children Survival:** Explored survival for passengers under 18 by sex and class.
+
+---
+
+## Tools & Libraries
+
+- Python 3.x  
+- Pandas, NumPy, Matplotlib  
+- Jupyter Notebook
+
+---
+
+## How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/mrahman2022/Machine_Learning.git
